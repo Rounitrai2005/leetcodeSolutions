@@ -1,38 +1,60 @@
+
 class Solution {
     public double findMedianSortedArrays(int[] nums1, int[] nums2) {
-        int[] result=new int[nums1.length+nums2.length];
-        int i=0;
-        int j=0;
-        int k=0;
-        double mid=0;
-        while(i<nums1.length &&j<nums2.length){
-            if(nums1[i]<nums2[j]){
-                result[k]=nums1[i];
-                i++;
-                k++;
+
+        // Always binary search on the smaller array
+        if (nums1.length > nums2.length) {
+            return findMedianSortedArrays(nums2, nums1);
+        }
+
+        int m = nums1.length;
+        int n = nums2.length;
+
+        int low = 0;
+        int high = m;
+
+        int half = (m + n + 1) / 2;
+
+        while (low <= high) {
+
+            int i = low + (high - low) / 2;
+            int j = half - i;
+
+            int maxLeft1 = (i == 0)
+                    ? Integer.MIN_VALUE : nums1[i - 1];
+
+            int minRight1 = (i == m)
+                    ? Integer.MAX_VALUE : nums1[i];
+
+            int maxLeft2 = (j == 0)
+                    ? Integer.MIN_VALUE : nums2[j - 1];
+
+            int minRight2 = (j == n)
+                    ? Integer.MAX_VALUE : nums2[j];
+
+            // Correct partition
+            if (maxLeft1 <= minRight2 &&
+                maxLeft2 <= minRight1) {
+
+                if ((m + n) % 2 != 0) {
+                    return Math.max(maxLeft1, maxLeft2);
+                }
+
+                return ((double) Math.max(maxLeft1, maxLeft2)
+                        + Math.min(minRight1, minRight2)) / 2.0;
             }
-            else{
-                result[k]=nums2[j];
-                j++;
-                k++;
+
+            // Move left
+            else if (maxLeft1 > minRight2) {
+                high = i - 1;
+            }
+
+            // Move right
+            else {
+                low = i + 1;
             }
         }
-        while(i<nums1.length){
-            result[k]=nums1[i];
-            k++;
-            i++;
-        }
-        while(j<nums2.length){
-            result[k]=nums2[j];
-            j++;
-            k++;
-        }
-        if(result.length %2 !=0){
-            mid=result[(result.length)/2];
-        }
-        else{
-            mid=(result[(result.length/2 -1)] + result[result.length /2])/2.0;
-        }
-        return mid;
+
+        return 0.0;
     }
 }
