@@ -6,7 +6,6 @@ class Solution {
         int left=0;
         int right=matrix[0].length-1;
         while(top<=bottom && left<=right){
-            //left to right
             for(int i=left;i<=right;i++){
                 ans.add(matrix[top][i]);
             }
@@ -19,13 +18,13 @@ class Solution {
                 for(int i=right;i>=left;i--){
                     ans.add(matrix[bottom][i]);
                 }
-                bottom--;
+            bottom--;
             }
             if(left<=right){
                 for(int i=bottom;i>=top;i--){
                     ans.add(matrix[i][left]);
                 }
-                left++;
+            left++;
             }
         }
         return ans;
