@@ -1,20 +1,18 @@
 class Solution {
-    public int findKthPositive(int[] arr, int k) {
-        HashSet<Integer> set=new HashSet<>();
-        int j=1;
-        int count=0;
-        for(int i=0;i<arr.length;i++){
-            set.add(arr[i]);
-        }
-        while(count<k){
-            if(!set.contains(j)){
-                count++;
+    public int findKthPositive(int[] arr, int k){
+        int low=0;
+        int high=arr.length-1;
+        while(low<=high){
+            int mid=low+(high-low)/2;
+            int correct=mid+1;
+            int missing=arr[mid]-correct;
+            if(missing>=k){
+                high=mid-1;
             }
-            if(count==k){
-                return j;
+            else{
+                low=mid+1;
             }
-            j++;
         }
-        return -1;
+        return high+1+k;
     }
 }
