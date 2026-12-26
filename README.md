@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0507-perfect-number) |
 | [0633-sum-of-square-numbers](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0633-sum-of-square-numbers) |
@@ -447,4 +448,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0257-binary-tree-paths) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
