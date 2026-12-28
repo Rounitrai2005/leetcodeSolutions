@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0283-move-zeroes) |
+| [0307-range-sum-query-mutable](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0307-range-sum-query-mutable) |
 | [0485-max-consecutive-ones](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0307-range-sum-query-mutable](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0307-range-sum-query-mutable) |
 | [0912-sort-an-array](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0232-implement-queue-using-stacks) |
+| [0307-range-sum-query-mutable](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0307-range-sum-query-mutable) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -455,4 +458,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0319-bulb-switcher) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0307-range-sum-query-mutable) |
+## Segment Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0307-range-sum-query-mutable) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
