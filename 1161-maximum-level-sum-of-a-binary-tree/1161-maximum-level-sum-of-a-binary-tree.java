@@ -15,14 +15,17 @@
  */
 class Solution {
     public int maxLevelSum(TreeNode root) {
-        int max=Integer.MIN_VALUE;
+        if(root==null){
+            return 0;
+        }
+        long max=Integer.MIN_VALUE;
         int idx=0;
         int ans=0;
         Queue<TreeNode> q=new LinkedList<>();
         q.add(root);
         while(!q.isEmpty()){
             int size=q.size();
-            int max2=0;
+            long max2=0;
             idx++;
             for(int i=0;i<size;i++){
                 TreeNode current=q.poll();
