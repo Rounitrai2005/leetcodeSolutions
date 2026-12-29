@@ -26,25 +26,17 @@ class Solution {
         if(root==null){
             return null;
         }
-        Queue<Node> q=new LinkedList<>();
-        q.add(root);
-        while(!q.isEmpty()){
-            int size=q.size();
-            for(int i=0;i<size;i++){
-                Node current=q.poll();
-                if(current.left!=null){
-                    q.add(current.left);
+        Node leftnode=root;
+        while(leftnode.left!=null){
+            Node current=leftnode;
+            while(current!=null){
+                current.left.next=current.right;
+                if(current.next!=null){
+                    current.right.next=current.next.left;
                 }
-                if(current.right!=null){
-                    q.add(current.right);
-                }
-                if(size-1==i){
-                    current.next=null;
-                }
-                else{
-                    current.next=q.peek();
-                }
+                current=current.next;
             }
+            leftnode=leftnode.left;
         }
         return root;
     }
