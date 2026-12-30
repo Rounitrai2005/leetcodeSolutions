@@ -434,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1609-even-odd-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1609-even-odd-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1609-even-odd-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1609-even-odd-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -491,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0993-cousins-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1609-even-odd-tree](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1609-even-odd-tree) |
 ## Backtracking
 |  |
 | ------- |
