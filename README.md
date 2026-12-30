@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2460-apply-operations-to-an-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1773-count-items-matching-a-rule](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1773-count-items-matching-a-rule) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1796-second-largest-digit-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2390-removing-stars-from-a-string) |
 | [3894-traffic-signal-color](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0645-set-mismatch](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0645-set-mismatch) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/1796-second-largest-digit-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3842-toggle-light-bulbs](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
@@ -255,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Rounitrai2005/leetcodeSolutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
